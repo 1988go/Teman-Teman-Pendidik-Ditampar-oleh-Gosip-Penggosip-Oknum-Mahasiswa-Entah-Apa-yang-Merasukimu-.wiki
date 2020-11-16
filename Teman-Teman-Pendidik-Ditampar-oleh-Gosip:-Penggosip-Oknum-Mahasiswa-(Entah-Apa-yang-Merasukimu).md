@@ -1,0 +1,2 @@
+[JURNAL TENTANG DOSEN DIGOSIPKAN OLEH MAHASISWA](https://doi.org/10.35542/osf.io/z6jeq)Welcome to the Teman-Teman-Pendidik-Ditampar-oleh-Gosip-Penggosip-Oknum-Mahasiswa-Entah-Apa-yang-Merasukimu- wiki!
+https://www.researchgate.net/publication/345957168_JURNAL_TENTANG_DOSEN_DIGOSIPKAN_OLEH_MAHASISWA
